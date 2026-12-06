@@ -41,6 +41,8 @@ jobs:
           mkdir -p deploy
           mv apps/customer/dist deploy/customer
           mv apps/admin/dist deploy/admin
+          cp index.html deploy/index.html
+          cp -R images deploy/images
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
