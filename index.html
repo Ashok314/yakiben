@@ -25,6 +25,7 @@
             nav: [
               { name: 'About', link: '#about' },
               { name: 'Product', link: '#product' },
+              { name: 'Case study', link: '#case' },
               { name: 'Pricing', link: '#pricing' },
               { name: 'Contact', link: '#contact' },
             ],
@@ -128,6 +129,43 @@
                 },
               ],
             },
+            idea: {
+              title: 'The idea',
+              cards: [
+                {
+                  title: 'A fit for how Japan eats',
+                  body: 'People often know tomorrow’s meal, or next week’s, before the day starts. Yakiben is built for that habit.',
+                },
+                {
+                  title: 'Orders before the day',
+                  body: 'The shop cooks for a list it already has. It does not wait for a courier to show up and then start.',
+                },
+                {
+                  title: 'No ads',
+                  body: 'Orders come from word of mouth and a flyer handed over at the counter. Guests then order on the shop’s own site. Marketing spend is zero.',
+                },
+                {
+                  title: 'The shop keeps the sale',
+                  body: 'A direct order has no marketplace fee. What the guest pays is what the shop keeps.',
+                },
+              ],
+            },
+            caseStudy: {
+              title: 'Case study',
+              intro: '炭火焼鳥＆インドカレー あちゃー, September–November.',
+              chartTitle: 'Share of sales retained',
+              yakiben: 'Yakiben',
+              uber: 'Uber Eats',
+              legendKept: 'Retained by the restaurant',
+              legendTaken: 'Fees and promotions',
+              months: [
+                { label: 'Sep', yakiben: 119010, uberSales: 274160, uberKept: 143640 },
+                { label: 'Oct', yakiben: 104380, uberSales: 326280, uberKept: 163518 },
+                { label: 'Nov', yakiben: 117110, uberSales: 477550, uberKept: 218190 },
+              ],
+              source: 'Actual results for these three months, rounded to the nearest ¥1,000.',
+              note: 'Bar height is gross sales. The percentage is the share retained by the restaurant.',
+            },
             pricing: {
               title: 'Pricing',
               content:
@@ -150,7 +188,7 @@
           announcement: {
             text: 'Explore our customer app for more features and benefits!',
             link: {
-              url: '/yakiben/customer',
+              url: 'https://achyaben.github.io/customer/#/',
               label: 'Click here',
             },
           },
@@ -158,7 +196,7 @@
             title: 'Yakiben',
             diagram: 'This diagram illustrates the key features and benefits of the product.',
             disclaimer:
-              '* Some images are AI-generated. Data in graphs are accurate as of July 2025.',
+              '* Some product images are AI-generated. Diagrams in the product section use figures from July 2025.',
             footer: '© 2025 Yakiben. All rights reserved.',
             themeToDark: 'Switch to dark mode',
             themeToLight: 'Switch to light mode',
@@ -172,6 +210,7 @@
             nav: [
               { name: 'について', link: '#about' },
               { name: 'プロダクト', link: '#product' },
+              { name: '事例', link: '#case' },
               { name: '料金', link: '#pricing' },
               { name: 'お問い合わせ', link: '#contact' },
             ],
@@ -266,6 +305,43 @@
                 },
               ],
             },
+            idea: {
+              title: 'やきべんの動機',
+              cards: [
+                {
+                  title: '日本の食べ方に合わせる',
+                  body: '明日や来週の食事を、当日より前に決めておくことが多いです。やきべんはその習慣に合わせて作っています。',
+                },
+                {
+                  title: '当日より前の注文',
+                  body: '店は、すでに分かっている一覧に合わせて作ります。配達員が来てから動き始める必要がありません。',
+                },
+                {
+                  title: '広告なし',
+                  body: '注文は口コミと、店頭で渡すチラシから来ます。お客さまは自店のサイトで注文します。広告費はゼロです。',
+                },
+                {
+                  title: '売上は店のもの',
+                  body: '自店の注文に販売手数料はありません。お客さまが払った金額が、そのまま店に残ります。',
+                },
+              ],
+            },
+            caseStudy: {
+              title: '事例',
+              intro: '炭火焼鳥＆インドカレー あちゃー。9月・10月・11月。',
+              chartTitle: '売上のうち店舗に残った割合',
+              yakiben: 'やきべん',
+              uber: 'Uber Eats',
+              legendKept: '店舗の受取',
+              legendTaken: '手数料・販促',
+              months: [
+                { label: '9月', yakiben: 119010, uberSales: 274160, uberKept: 143640 },
+                { label: '10月', yakiben: 104380, uberSales: 326280, uberKept: 163518 },
+                { label: '11月', yakiben: 117110, uberSales: 477550, uberKept: 218190 },
+              ],
+              source: 'この3ヶ月の実績を、1,000円単位で四捨五入しています。',
+              note: '棒の高さは売上高です。パーセントは、そのうち店舗に残った割合です。',
+            },
             pricing: {
               title: '料金',
               content:
@@ -287,7 +363,7 @@
           announcement: {
             text: 'お客様向けアプリで、機能とメリットをご覧ください。',
             link: {
-              url: '/yakiben/customer',
+              url: 'https://achyaben.github.io/customer/#/',
               label: 'こちら',
             },
           },
@@ -295,7 +371,7 @@
             title: 'やきべん',
             diagram: 'この図は、プロダクトの主な機能とメリットを示しています。',
             disclaimer:
-              '※ 一部の画像はAIで作成しています。グラフのデータは2025年7月時点のものです。',
+              '※ プロダクトの画像の一部はAIで作成しています。プロダクト内の図は2025年7月時点のものです。',
             footer: '© 2025 やきべん. 無断転載を禁じます。',
             themeToDark: 'ダークモードにする',
             themeToLight: 'ライトモードにする',
@@ -354,6 +430,102 @@
         container.append(link);
       }
 
+      function roundToThousand(amount) {
+        return Math.round(amount / 1000) * 1000;
+      }
+
+      function renderStack(study, max, name, sale, kept, percent) {
+        const taken = sale - kept;
+        const column = document.createElement('div');
+        column.className = 'flex flex-col items-center w-24 h-full';
+
+        const percentLabel = document.createElement('div');
+        percentLabel.className = 'h-8 text-sm font-bold text-center';
+        percentLabel.textContent = `${percent}%`;
+
+        const track = document.createElement('div');
+        track.className = 'flex flex-col justify-end w-12 flex-1';
+
+        if (taken > 0) {
+          const missing = document.createElement('div');
+          missing.className = 'bg-slate-400 dark:bg-slate-500 w-full';
+          missing.style.height = `${(taken / max) * 100}%`;
+          track.appendChild(missing);
+        }
+
+        const reached = document.createElement('div');
+        reached.className = 'bg-[#DC143C] w-full';
+        reached.style.height = `${(kept / max) * 100}%`;
+        track.appendChild(reached);
+
+        const channel = document.createElement('div');
+        channel.className = 'h-5 mt-2 text-xs font-medium text-center';
+        channel.textContent = name;
+
+        column.append(percentLabel, track, channel);
+        return column;
+      }
+
+      function renderKeptChart(study) {
+        const months = study.months.map((month) => ({
+          label: month.label,
+          yakiben: roundToThousand(month.yakiben),
+          uberSales: roundToThousand(month.uberSales),
+          uberKept: roundToThousand(month.uberKept),
+          uberPercent: Math.round((month.uberKept / month.uberSales) * 100),
+        }));
+        const max = Math.max(...months.map((month) => month.uberSales));
+        const wrap = document.createElement('div');
+        wrap.className = 'bg-white dark:bg-gray-900 rounded-lg shadow-md p-6';
+
+        const title = document.createElement('h3');
+        title.className = 'text-xl font-bold text-center';
+        title.textContent = study.chartTitle;
+
+        const source = document.createElement('p');
+        source.className = 'text-sm text-gray-500 dark:text-gray-400 text-center mb-4';
+        source.textContent = study.source;
+
+        const plot = document.createElement('div');
+        plot.className = 'flex items-stretch justify-around h-80';
+
+        months.forEach((month) => {
+          const group = document.createElement('div');
+          group.className = 'flex flex-col items-center h-full';
+
+          const bars = document.createElement('div');
+          bars.className = 'flex items-stretch justify-center gap-3 flex-1';
+          bars.append(
+            renderStack(study, max, study.yakiben, month.yakiben, month.yakiben, 100),
+            renderStack(study, max, study.uber, month.uberSales, month.uberKept, month.uberPercent)
+          );
+
+          const label = document.createElement('div');
+          label.className = 'mt-2 font-bold';
+          label.textContent = month.label;
+
+          group.append(bars, label);
+          plot.appendChild(group);
+        });
+
+        const legend = document.createElement('div');
+        legend.className = 'flex justify-center gap-6 mt-4 text-sm';
+        [
+          { name: study.legendKept, color: 'bg-[#DC143C]' },
+          { name: study.legendTaken, color: 'bg-slate-400' },
+        ].forEach((item) => {
+          const entry = document.createElement('span');
+          entry.className = 'inline-flex items-center gap-2';
+          const swatch = document.createElement('span');
+          swatch.className = `${item.color} inline-block w-3 h-3`;
+          entry.append(swatch, document.createTextNode(item.name));
+          legend.appendChild(entry);
+        });
+
+        wrap.append(title, source, plot, legend);
+        return wrap;
+      }
+
       function renderPage() {
         const lang = currentLang();
         const content = copy[lang];
@@ -407,6 +579,32 @@
 
         document.getElementById('value-title').textContent = content.sections.value.title;
         document.getElementById('value-content').textContent = content.sections.value.content;
+
+        const idea = content.sections.idea;
+        document.getElementById('idea-title').textContent = idea.title;
+        const ideaCards = document.getElementById('idea-cards');
+        ideaCards.replaceChildren();
+        idea.cards.forEach((card) => {
+          const item = document.createElement('div');
+          item.className = 'bg-white dark:bg-gray-900 p-6 rounded-lg shadow-md text-left';
+          const heading = document.createElement('h3');
+          heading.className = 'text-xl font-bold mb-2';
+          heading.textContent = card.title;
+          const body = document.createElement('p');
+          body.className = 'text-gray-600 dark:text-gray-300';
+          body.textContent = card.body;
+          item.append(heading, body);
+          ideaCards.appendChild(item);
+        });
+
+        const study = content.sections.caseStudy;
+        document.getElementById('case-title').textContent = study.title;
+        document.getElementById('case-intro').textContent = study.intro;
+        document.getElementById('case-note').textContent = study.note;
+        const caseCharts = document.getElementById('case-charts');
+        caseCharts.replaceChildren();
+        caseCharts.appendChild(renderKeptChart(study));
+
         document.getElementById('pricing-title').textContent = content.sections.pricing.title;
         document.getElementById('pricing-content').textContent = content.sections.pricing.content;
         document.getElementById('contact-title').textContent = content.sections.contact.title;
@@ -567,8 +765,20 @@
         <p id="value-content" class="text-lg text-gray-600 dark:text-gray-300"></p>
       </section>
 
+      <section id="idea" class="text-center mb-12 mx-auto max-w-4xl">
+        <h2 id="idea-title" class="text-4xl font-bold mb-6"></h2>
+        <div id="idea-cards" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </section>
+
       <section id="product" class="w-full text-center mx-auto px-4">
         <div id="product-features"></div>
+      </section>
+
+      <section id="case" class="text-center mt-12 mx-auto max-w-4xl">
+        <h2 id="case-title" class="text-4xl font-bold mb-4"></h2>
+        <p id="case-intro" class="text-lg text-gray-600 dark:text-gray-300 mb-8"></p>
+        <div id="case-charts" class="text-left"></div>
+        <p id="case-note" class="text-lg text-gray-600 dark:text-gray-300 mt-6"></p>
       </section>
 
       <section id="pricing" class="text-center mt-12">
